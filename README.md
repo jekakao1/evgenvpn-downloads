@@ -1,18 +1,18 @@
 # EvgenVPN
 
-**Открытое тестирование · 0.4.1**
+**Открытое тестирование · 0.4.2**
 
-[Сайт проекта](https://evgenvpn.ru) · [Личный кабинет](https://evgenvpn.ru/cabinet) · [О выпуске и контрольные суммы](https://github.com/jekakao1/evgenvpn-downloads/releases/tag/v0.4.1)
+[Сайт проекта](https://evgenvpn.ru) · [Личный кабинет](https://evgenvpn.ru/cabinet) · [О выпуске и контрольные суммы](https://github.com/jekakao1/evgenvpn-downloads/releases/tag/v0.4.2)
 
 ## Скачать EvgenVPN
 
 | Устройство | Файл |
 |---|---|
-| Windows 10 и 11, x64 | [Установщик](https://github.com/jekakao1/evgenvpn-downloads/releases/download/v0.4.1/EvgenVPN-Setup-x64.exe) |
-| Android 9 и новее, ARM64 или x86_64 | [Приложение APK](https://github.com/jekakao1/evgenvpn-downloads/releases/download/v0.4.1/EvgenVPN-Android.apk) |
-| Linux x64 | [Архив для тестирования](https://github.com/jekakao1/evgenvpn-downloads/releases/download/v0.4.1/EvgenVPN-Linux-x64.tar.gz) |
-| Mac c чипом Apple | [Архив для разработчиков](https://github.com/jekakao1/evgenvpn-downloads/releases/download/v0.4.1/EvgenVPN-macOS-Apple-Silicon.zip) |
-| Mac с процессором Intel | [Архив для разработчиков](https://github.com/jekakao1/evgenvpn-downloads/releases/download/v0.4.1/EvgenVPN-macOS-Intel.zip) |
+| Windows 10 и 11, x64 | [Установщик](https://github.com/jekakao1/evgenvpn-downloads/releases/download/v0.4.2/EvgenVPN-Setup-x64.exe) |
+| Android 9 и новее, ARM64 или x86_64 | [Приложение APK](https://github.com/jekakao1/evgenvpn-downloads/releases/download/v0.4.2/EvgenVPN-Android.apk) |
+| Linux x64 | [Архив для тестирования](https://github.com/jekakao1/evgenvpn-downloads/releases/download/v0.4.2/EvgenVPN-Linux-x64.tar.gz) |
+| Mac c чипом Apple | [Архив для разработчиков](https://github.com/jekakao1/evgenvpn-downloads/releases/download/v0.4.2/EvgenVPN-macOS-Apple-Silicon.zip) |
+| Mac с процессором Intel | [Архив для разработчиков](https://github.com/jekakao1/evgenvpn-downloads/releases/download/v0.4.2/EvgenVPN-macOS-Intel.zip) |
 
 Для iPhone и iPad готовой сборки пока нет. Для установки используйте ссылки из таблицы. В автоматически созданных GitHub архивах Source code находится только содержимое этой страницы загрузок.
 
@@ -21,6 +21,10 @@
 1. Войдите через Telegram или почту, привязанную к вашему кабинету. Также можно добавить ссылку или QR-код из кабинета.
 2. Выберите «Добавить на устройство» и подтвердите привязку. Новая установка может занять место в подписке.
 3. Оставьте «Авто» или выберите страну и нажмите «Подключить». Дождитесь проверки связи. После подключения появятся скорость и кнопка «Отключить».
+
+## Видео на Android
+
+На вкладке Zapret начните с «Обычного» профиля. Если лента загружается, а видео зависает, нажмите «YouTube зависает?» и подтвердите переключение. Затем закройте и заново откройте YouTube. В профиле «YouTube» UDP 443 закрыт для всех приложений. Чтобы снять это ограничение, выберите «Совместимый». Локальный режим не меняет IP. Доступность видео зависит от сети.
 
 ## Обновление
 
