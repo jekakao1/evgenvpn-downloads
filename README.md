@@ -1,18 +1,18 @@
 # EvgenVPN
 
-**Открытое тестирование · 0.6.0**
+**Открытое тестирование · 0.6.1**
 
-[Сайт проекта](https://evgenvpn.ru) · [Личный кабинет](https://evgenvpn.ru/cabinet) · [О выпуске и контрольные суммы](https://github.com/jekakao1/evgenvpn-downloads/releases/tag/v0.6.0)
+[Сайт проекта](https://evgenvpn.ru) · [Личный кабинет](https://evgenvpn.ru/cabinet) · [О выпуске и контрольные суммы](https://github.com/jekakao1/evgenvpn-downloads/releases/tag/v0.6.1)
 
 ## Скачать EvgenVPN
 
 | Устройство | Файл |
 |---|---|
-| Windows 10 и 11, x64 | [Установщик](https://github.com/jekakao1/evgenvpn-downloads/releases/download/v0.6.0/EvgenVPN-Setup-x64.exe) |
-| Android 9 и новее, ARM64 или x86_64 | [Приложение APK](https://github.com/jekakao1/evgenvpn-downloads/releases/download/v0.6.0/EvgenVPN-Android.apk) |
-| Linux x64 | [Архив для тестирования](https://github.com/jekakao1/evgenvpn-downloads/releases/download/v0.6.0/EvgenVPN-Linux-x64.tar.gz) |
-| Mac c чипом Apple | [Архив для разработчиков](https://github.com/jekakao1/evgenvpn-downloads/releases/download/v0.6.0/EvgenVPN-macOS-Apple-Silicon.zip) |
-| Mac с процессором Intel | [Архив для разработчиков](https://github.com/jekakao1/evgenvpn-downloads/releases/download/v0.6.0/EvgenVPN-macOS-Intel.zip) |
+| Windows 10 и 11, x64 | [Установщик](https://github.com/jekakao1/evgenvpn-downloads/releases/download/v0.6.1/EvgenVPN-Setup-x64.exe) |
+| Android 9 и новее, ARM64 или x86_64 | [Приложение APK](https://github.com/jekakao1/evgenvpn-downloads/releases/download/v0.6.1/EvgenVPN-Android.apk) |
+| Linux x64 | [Архив для тестирования](https://github.com/jekakao1/evgenvpn-downloads/releases/download/v0.6.1/EvgenVPN-Linux-x64.tar.gz) |
+| Mac c чипом Apple | [Архив для разработчиков](https://github.com/jekakao1/evgenvpn-downloads/releases/download/v0.6.1/EvgenVPN-macOS-Apple-Silicon.zip) |
+| Mac с процессором Intel | [Архив для разработчиков](https://github.com/jekakao1/evgenvpn-downloads/releases/download/v0.6.1/EvgenVPN-macOS-Intel.zip) |
 
 Для iPhone и iPad готовой сборки пока нет. Для установки используйте ссылки из таблицы. В автоматически созданных GitHub архивах Source code находится только содержимое этой страницы загрузок.
 
