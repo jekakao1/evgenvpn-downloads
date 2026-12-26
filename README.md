@@ -1,18 +1,18 @@
 # EvgenVPN
 
-**Открытое тестирование · 0.6.2**
+**Открытое тестирование · 0.6.3**
 
-[Сайт проекта](https://evgenvpn.ru) · [Личный кабинет](https://evgenvpn.ru/cabinet) · [О выпуске и контрольные суммы](https://github.com/jekakao1/evgenvpn-downloads/releases/tag/v0.6.2)
+[Сайт проекта](https://evgenvpn.ru) · [Личный кабинет](https://evgenvpn.ru/cabinet) · [О выпуске и контрольные суммы](https://github.com/jekakao1/evgenvpn-downloads/releases/tag/v0.6.3)
 
 ## Скачать EvgenVPN
 
 | Устройство | Файл |
 |---|---|
-| Windows 10 и 11, x64 | [Установщик](https://github.com/jekakao1/evgenvpn-downloads/releases/download/v0.6.2/EvgenVPN-Setup-x64.exe) |
-| Android 9 и новее, ARM64 или x86_64 | [Приложение APK](https://github.com/jekakao1/evgenvpn-downloads/releases/download/v0.6.2/EvgenVPN-Android.apk) |
-| Linux x64 | [Архив для тестирования](https://github.com/jekakao1/evgenvpn-downloads/releases/download/v0.6.2/EvgenVPN-Linux-x64.tar.gz) |
-| Mac c чипом Apple | [Архив для разработчиков](https://github.com/jekakao1/evgenvpn-downloads/releases/download/v0.6.2/EvgenVPN-macOS-Apple-Silicon.zip) |
-| Mac с процессором Intel | [Архив для разработчиков](https://github.com/jekakao1/evgenvpn-downloads/releases/download/v0.6.2/EvgenVPN-macOS-Intel.zip) |
+| Windows 10 и 11, x64 | [Установщик](https://github.com/jekakao1/evgenvpn-downloads/releases/download/v0.6.3/EvgenVPN-Setup-x64.exe) |
+| Android 9 и новее, ARM64 или x86_64 | [Приложение APK](https://github.com/jekakao1/evgenvpn-downloads/releases/download/v0.6.3/EvgenVPN-Android.apk) |
+| Linux x64 | [Архив для тестирования](https://github.com/jekakao1/evgenvpn-downloads/releases/download/v0.6.3/EvgenVPN-Linux-x64.tar.gz) |
+| Mac с чипом Apple | [Архив для разработчиков](https://github.com/jekakao1/evgenvpn-downloads/releases/download/v0.6.3/EvgenVPN-macOS-Apple-Silicon.zip) |
+| Mac с процессором Intel | [Архив для разработчиков](https://github.com/jekakao1/evgenvpn-downloads/releases/download/v0.6.3/EvgenVPN-macOS-Intel.zip) |
 
 Для iPhone и iPad готовой сборки пока нет. Для установки используйте ссылки из таблицы. В автоматически созданных GitHub архивах Source code находится только содержимое этой страницы загрузок.
 
@@ -33,7 +33,9 @@
 ## Важно для участников тестирования
 
 - Версия для предварительной проверки. На отдельных устройствах возможны ошибки подключения, маршрутизации и обновления. При обрыве соединения приложение не блокирует весь трафик.
-- Windows пока без подписи издателя. APK подписан тестовым ключом. Для Linux нужны доступные системное хранилище секретов и песочница Chromium. Графический запуск Linux и macOS ещё не подтверждён. Для macOS отсутствуют Developer ID и нотариальное заверение, система может запретить запуск. Не отключайте защиту ОС.
+- На Android APK подписан тестовым ключом. Если Play Protect блокирует установку, остановитесь, сохраните текст предупреждения и сверьте контрольную сумму файла с разделом «О выпуске». Оставьте [защиту Google](https://support.google.com/googleplay/answer/2812853?hl=ru) включённой.
+- Если в 0.6.2 включали «Точка доступа и LAN», выключите раздачу и переподключитесь до обновления. В 0.6.3 для раздачи нужен новый пароль на каждый сеанс. Включайте её только в своей доверенной сети.
+- Установщик Windows пока без подписи издателя. На Linux нужны системное хранилище секретов, systemd-resolved, polkit и изоляция Chromium. Рабочий стол проверялся в тестовой Debian. Сборки macOS ещё не проверены на Mac, у них нет подписи Developer ID и нотариального заверения. Не отключайте защиту ОС.
 - Кабинет работает с действующей подпиской. Подтверждённое удаление устройства, отправка обращения или оплата относятся к вашему настоящему аккаунту. Не публикуйте личную ссылку, QR-код, коды входа или платёжные данные.
 - При проблемах откройте «Помощь» в приложении или [кабинет на сайте](https://evgenvpn.ru/cabinet). Укажите версию программы, систему и шаг, на котором возникла ошибка. На Android приложите короткий код с экрана, если он есть. Не отправляйте QR-код и данные подписки.
 
